@@ -85,8 +85,8 @@ The dataset contains employee-level HR information such as:
 Aspiring Data Analyst | Power BI | SQL | Python  
 📍 UAE  
 
-🔗 LinkedIn: *(Add your LinkedIn profile link here)*  
-🔗 Portfolio/GitHub: *(Optional personal website or GitHub profile)*
+🔗 LinkedIn: https://www.linkedin.com/in/shahinshababp 
+🔗 Portfolio/GitHub: https://www.github.com/shahinshabab
 
 ---
 
